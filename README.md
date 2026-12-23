@@ -71,7 +71,7 @@ python core/eval.py --config_path ./configs/DFAUST/eval/dfaust_eval_partial.yaml
 
 ## Demo
 
-You can run `demo/infer.py` to get the predicted mesh sequence for the inputs located in `demo/inputs`, before running the demo, you need to download the [pretrained models](https://drive.google.com/drive/folders/1dvn-u2BCPkmRWH9wsDdxLOqTV8SzPb7i?usp=sharing) and put them in the `ckpts` directory.
+You can run `demo/infer.py` to get the predicted mesh sequence for the inputs located in `demo/inputs`. Before running the demo, download the four DT4D checkpoints `DT4D/vae/dt4d_shape_ae.pth`, `DT4D/vae/dt4d_deform_ae.pth`, `DT4D/sparse/dt4d_shape_diff_sparse.pth` and `DT4D/sparse/dt4d_deform_diff_sparse.pth` from the [pretrained models](https://drive.google.com/drive/folders/1Fg7glEYe4Dy4i5aezTP-MIuiNClzDuMc?usp=sharing) and put them directly in `ckpts/DT4D`.
 
 ## Citation
 ```
